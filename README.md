@@ -1,10 +1,10 @@
 # Group Habit Tracking Project
 
-### Group:
+### Group Members:
 
-* Ali
-* Aly
+* Ali Badr
+* Aly Ibrahim
 * Yaseen
 * Fares
 * Ramiz
-* Sajid  
+* Sajid 
